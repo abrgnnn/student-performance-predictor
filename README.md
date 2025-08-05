@@ -11,14 +11,14 @@ Course Recommendation – Recommends future courses based on strong past perform
 Dropout Risk Analysis – Clusters students by academic risk level to support early intervention.
 
 Check  Here for the screenshots of the project
-[Home Page](screenshots\HomePage.pdf)  
+[Home Page](screenshots/HomePage.pdf)  
 [Landing Page](screenshots/LandingPage.pdf)  
 [Dashboard Page](screenshots/DashboardPage.pdf)  
 
-[Course Prediction](screenshots\AdminPanel(Models)\CoursePrediction.pdf)  
-[Course Recommendation](screenshots\AdminPanel(Models)\CourseRecommendation.pdf)  
-[Instructor Recommendation](screenshots\AdminPanel(Models)\DashboardPage.pdf)  
-[Dropout Risk](screenshots\AdminPanel(Models)\DropOutRisk.pdf)  
+[Course Prediction](screenshots\AdminPanel(Models)/CoursePrediction.pdf)  
+[Course Recommendation](screenshots\AdminPanel(Models)/CourseRecommendation.pdf)  
+[Instructor Recommendation](screenshots\AdminPanel(Models)/DashboardPage.pdf)  
+[Dropout Risk](screenshots\AdminPanel(Models)/DropOutRisk.pdf)  
 
 # Django Project Setup Guide
 
